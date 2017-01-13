@@ -2,7 +2,7 @@
 
 This guide is intended to guide those who wish to contribute to the Web project in setting up a running development instance of the back-end to work with. Those seeking how to deploy this onto a production server should stay tuned. **Note that this guide is still under construction!**
 
-_Anyone having issues following this guide should feel free to leave a question in this guide's comments._
+_Anyone having issues following this guide should feel free to leave a question in this [this issue](https://github.com/TravelMapping/Web/issues/90)._
 
 ##Table of Contents:
 * [Windows Setup](#windows)
