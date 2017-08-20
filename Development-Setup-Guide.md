@@ -101,7 +101,7 @@ echo "Running Travel Mapping update script..."
 # a TravelMapping.sql file in our working directory, as well as some CSV and graph files.
 # 
 # Graph files take a while to generate, so --skipgraphs is enabled.
-$PROJECT_HOME/DataProcessing/siteupdate/python-teresco/siteupdate.py --skipgraphs -w $HWY_DATA -u $USR_DATA -d TravelMapping -l $LOGS -c $CSV -g $GRAPHS
+$PROJ_HOME/DataProcessing/siteupdate/python-teresco/siteupdate.py --skipgraphs -w $HWY_DATA -u $USR_DATA -d TravelMapping -l $LOGS -c $CSV -g $GRAPHS
 ```
 * Copy this into a .sh file and run it (make sure to make it executable). This should take several minutes.
 * This produces a file `TravelMapping.sql`, which we can then insert into our database:
